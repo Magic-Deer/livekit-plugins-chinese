@@ -3,7 +3,7 @@ from .stt import STT
 from .tts import TTS
 from .version import __version__
 
-__all__ = ["TTS", "LLM", "STT", "__version__"]
+__all__ = ["TTS", "LLM", "STT", "realtime", "__version__"]
 
 from livekit.agents import Plugin
 
